@@ -1,0 +1,29 @@
+1781535881.792 10245 18148 18148 D Capacitor: App restarted
+1781535881.795 10245 18148 18148 D Capacitor: App started
+1781535881.796 10245 18148 18148 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@4db954c
+1781535881.805 10245 18148 18148 D Capacitor/AppPlugin: Firing change: true
+1781535881.805 10245 18148 18148 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+1781535881.806 10245 18148 18148 D Capacitor/AppPlugin: No listeners found for event appStateChange
+1781535881.806 10245 18148 18148 V Capacitor/AppPlugin: Notifying listeners for event resume
+1781535881.806 10245 18148 18148 D Capacitor/AppPlugin: No listeners found for event resume
+1781535881.806 10245 18148 18148 D Capacitor: App resumed
+1781535881.816 10245 18148 18148 D VRI[MainActivity]: visibilityChanged oldVisibility=false newVisibility=true
+1781535881.993 10245 18148 18148 D InsetsController: hide(ime())
+1781535881.993 10245 18148 18148 I ImeTracker: com.cheftovers.app:11bf2e97: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+1781535885.724 10245 18148 18148 E Capacitor/Console: File: https://localhost/assets/main.D2jJe5bw.js - Line 8 - Msg: Error: `CollapsibleTrigger` must be used within `Collapsible`
+1781535885.729 10245 18148 18148 E Capacitor/Console: File: https://localhost/assets/main.D2jJe5bw.js - Line 8 - Msg: Error: `CollapsibleContent` must be used within `Collapsible`
+1781535885.732 10245 18148 18148 E Capacitor/Console: File: https://localhost/assets/main.D2jJe5bw.js - Line 8 - Msg: Error: `CollapsibleTrigger` must be used within `Collapsible`
+1781535885.734 10245 18148 18148 E Capacitor/Console: File: https://localhost/assets/main.D2jJe5bw.js - Line 8 - Msg: Error: `CollapsibleContent` must be used within `Collapsible`
+1781535885.735 10245 18148 18148 E Capacitor/Console: File:  - Line 827 - Msg: Error: `CollapsibleTrigger` must be used within `Collapsible`
+1781535885.738 10245 18148 18148 E Capacitor/Console: File: https://localhost/assets/main.D2jJe5bw.js - Line 6 - Msg: Uncaught Error: `CollapsibleTrigger` must be used within `Collapsible`
+1781535885.759 10245 18148 18148 E Capacitor: JavaScript Error: {"type":"js.error","error":{"message":"Uncaught Error: `CollapsibleTrigger` must be used within `Collapsible`","url":"https://localhost/assets/main.D2jJe5bw.js","line":6,"col":3318,"errorObject":"{}"}}
+1781535891.319 10245 18148 18148 V Capacitor/AppPlugin: Notifying listeners for event pause
+1781535891.319 10245 18148 18148 D Capacitor/AppPlugin: No listeners found for event pause
+1781535891.319 10245 18148 18148 D Capacitor: App paused
+1781535891.915 10245 18148 18148 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+1781535891.953 10245 18148 18148 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@512517f
+1781535891.959 10245 18148 18148 D Capacitor/AppPlugin: Firing change: false
+1781535891.959 10245 18148 18148 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+1781535891.959 10245 18148 18148 D Capacitor/AppPlugin: No listeners found for event appStateChange
+1781535891.960 10245 18148 18148 D Capacitor: App stopped
+1781535891.962 10245 18148 18148 D Capacitor: Saving instance state!

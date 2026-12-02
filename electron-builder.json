@@ -1,0 +1,28 @@
+{
+  "productName": "Cheftovers",
+  "appId": "com.cheftovers.app",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "electron/**/*",
+    ".output/**/*",
+    "node_modules/**/*",
+    "package.json"
+  ],
+  "linux": {
+    "target": "AppImage",
+    "category": "Utility",
+    "desktop": {
+      "Name": "Cheftovers",
+      "Comment": "Your smart kitchen companion",
+      "Keywords": "recipes,inventory,kitchen,cooking"
+    }
+  },
+  "extraResources": [
+    {
+      "from": ".output",
+      "to": ".output"
+    }
+  ]
+}

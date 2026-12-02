@@ -1,0 +1,16 @@
+appId: com.teche.Cheftovers
+productName: Cheftovers
+directories:
+  output: release
+files:
+  - electron/**/*
+  - package.json
+extraResources:
+  - from: index.html
+    to: index.html
+  - from: .output
+    to: .output
+linux:
+  target:
+    - AppImage
+  category: Utility
