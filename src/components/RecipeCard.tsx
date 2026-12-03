@@ -144,11 +144,19 @@ const RecipeCard = ({ recipe, onSave, onPass }: RecipeCardProps) => {
                   </span>
                 </h4>
                 <ul className="list-disc pl-5 space-y-1.5 text-sm text-gray-700 leading-relaxed">
-                  {recipe.ingredients.map((ingredient, index) => (
-                    <li key={index} className="hover:text-green-700 transition-colors">
-                      {ingredient}
-                    </li>
-                  ))}
+                  {recipe.ingredients.map((ingredient, index) => {
+                    const text =
+                      typeof ingredient === 'string'
+                        ? ingredient
+                        : ingredient?.name && ingredient?.quantity
+                          ? `${ingredient.name} (${ingredient.quantity})`
+                          : String(ingredient);
+                    return (
+                      <li key={index} className="hover:text-green-700 transition-colors">
+                        {text}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
 

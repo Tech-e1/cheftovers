@@ -139,9 +139,15 @@ const SavedRecipes = ({ recipes, onRemoveRecipe }: SavedRecipesProps) => {
                       <span className="bg-green-100 text-green-800 rounded-full px-2 py-1 text-xs font-medium">Ingredients</span>
                     </h4>
                     <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700">
-                      {recipe.ingredients.map((ingredient, index) => (
-                        <li key={index}>{ingredient}</li>
-                      ))}
+                      {recipe.ingredients.map((ingredient, index) => {
+                        const text =
+                          typeof ingredient === 'string'
+                            ? ingredient
+                            : ingredient?.name && ingredient?.quantity
+                              ? `${ingredient.name} (${ingredient.quantity})`
+                              : String(ingredient);
+                        return <li key={index}>{text}</li>;
+                      })}
                     </ul>
                   </div>
 
