@@ -10,44 +10,51 @@ var public_assets_data_default = {
 	"/favicon.ico": {
 		"type": "image/vnd.microsoft.icon",
 		"etag": "\"15f09-4MFHRo4azA6knOGNmsefGO+QUAE\"",
-		"mtime": "2026-12-02T18:49:12.890Z",
+		"mtime": "2026-12-03T17:03:04.726Z",
 		"size": 89865,
 		"path": "../public/favicon.ico"
-	},
-	"/freshbite.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"17298-YIFwZY0gbuGK7g9gc0jjV6QEO9A\"",
-		"mtime": "2026-12-02T18:49:12.890Z",
-		"size": 94872,
-		"path": "../public/freshbite.jpg"
 	},
 	"/placeholder.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"cb5-3cfZ/x0uNhX4kurZGAkOBE4K/G0\"",
-		"mtime": "2026-12-02T18:49:12.890Z",
+		"mtime": "2026-12-03T17:03:04.739Z",
 		"size": 3253,
 		"path": "../public/placeholder.svg"
 	},
-	"/assets/index-9v2pn_H6.css": {
-		"type": "text/css; charset=utf-8",
-		"etag": "\"e7f3-gg09a0DORbwrZyYeV7HLmCnimGc\"",
-		"mtime": "2026-12-02T18:49:12.861Z",
-		"size": 59379,
-		"path": "../public/assets/index-9v2pn_H6.css"
+	"/freshbite.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17298-YIFwZY0gbuGK7g9gc0jjV6QEO9A\"",
+		"mtime": "2026-12-03T17:03:04.748Z",
+		"size": 94872,
+		"path": "../public/freshbite.jpg"
 	},
 	"/robots.txt": {
 		"type": "text/plain; charset=utf-8",
 		"etag": "\"a0-CKGXSIe7TSsqDTmGm/nY1t/o5d0\"",
-		"mtime": "2026-12-02T18:49:12.891Z",
+		"mtime": "2026-12-03T17:03:04.740Z",
 		"size": 160,
 		"path": "../public/robots.txt"
 	},
-	"/assets/index-a8B3oQ50.js": {
+	"/assets/index-9v2pn_H6.css": {
+		"type": "text/css; charset=utf-8",
+		"etag": "\"e7f3-gg09a0DORbwrZyYeV7HLmCnimGc\"",
+		"mtime": "2026-12-03T17:03:04.660Z",
+		"size": 59379,
+		"path": "../public/assets/index-9v2pn_H6.css"
+	},
+	"/freshbite.ico": {
+		"type": "image/vnd.microsoft.icon",
+		"etag": "\"4203e-qjlaY7zfdsSv13jrSGjoAj4qJHU\"",
+		"mtime": "2026-12-03T17:03:04.691Z",
+		"size": 270398,
+		"path": "../public/freshbite.ico"
+	},
+	"/assets/index-Dc6CZyr0.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"5b1a7-pKeyet6VGcI5JO1dzSLUlRTTPZo\"",
-		"mtime": "2026-12-02T18:49:12.860Z",
-		"size": 373159,
-		"path": "../public/assets/index-a8B3oQ50.js"
+		"etag": "\"5b263-Wu2dXpWsOoj1JLzpX4lsXC4zKxM\"",
+		"mtime": "2026-12-03T17:03:04.659Z",
+		"size": 373347,
+		"path": "../public/assets/index-Dc6CZyr0.js"
 	}
 };
 // #nitro/virtual/public-assets-node
@@ -145,21 +152,21 @@ var findRouteRules = /* @__PURE__ */ (() => {
 		return r.reverse();
 	};
 })();
-var _lazy_1f60f632837463f2 = defineLazyEventHandler(() => import("./_routes/api/generate_recipes.mjs"));
-var _lazy_6aa0f009ae2526a3 = defineLazyEventHandler(() => import("./_routes/api/recipe_search.mjs"));
-var _lazy_110f52544a48313d = defineLazyEventHandler(() => import("./_chunks/renderer-template.mjs"));
+var _lazy_3858610e0400b670 = defineLazyEventHandler(() => import("./_routes/api/generate_recipes.mjs"));
+var _lazy_5184fd5e6c9a2e39 = defineLazyEventHandler(() => import("./_routes/api/recipe_search.mjs"));
+var _lazy_2db401eedfd6dc68 = defineLazyEventHandler(() => import("./_chunks/renderer-template.mjs"));
 var findRoute = /* @__PURE__ */ (() => {
 	const $0 = {
 		route: "/api/generate-recipes",
 		method: "post",
-		handler: _lazy_1f60f632837463f2
+		handler: _lazy_3858610e0400b670
 	}, $1 = {
 		route: "/api/recipe-search",
 		method: "post",
-		handler: _lazy_6aa0f009ae2526a3
+		handler: _lazy_5184fd5e6c9a2e39
 	}, $2 = {
 		route: "/**",
-		handler: _lazy_110f52544a48313d
+		handler: _lazy_2db401eedfd6dc68
 	};
 	return (m, p) => {
 		if (p.charCodeAt(p.length - 1) === 47) p = p.slice(0, -1);
